@@ -1,0 +1,12 @@
+<p>Selección: Circulo</p>
+<ion-card>
+  <h1>Circulo</h1>
+  <h3>Perimetro</h3>
+  <P>El perimetro de un circulo es la longitud de la linea que forma su borde.</P>
+
+  <ion-img class="figura-img" src="assets\img\circulo.png" alt="circulo"></ion-img>
+ 
+  <h2>P = a + b + c</h2>
+      <ion-input type="number" label="Ingresar radio: " [(ngModel)]="radio"></ion-input>
+      <ion-button (click)="calcular()">CALCULAR EL PERÍMETRO</ion-button>
+      <p *ngIf="perimetro > 0">Perímetro: {{ perimetro.toFixed(2) }}</p>

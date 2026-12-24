@@ -1,0 +1,16 @@
+h1{
+  color:black;
+}
+.figura-img {
+  width: 300px; /* ancho */
+  margin: 16px auto; /* la centra */
+}
+ion-card {
+  width: 500px; /* ancho */
+  margin: 16px auto; /* la centra */
+}
+ion-input {
+  background-color: grayscale($color: #e6d8d8);
+  border-bottom: 2px solid black;
+  color: black;
+}
