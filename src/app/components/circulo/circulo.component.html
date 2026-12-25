@@ -6,7 +6,7 @@
 
   <ion-img class="figura-img" src="assets\img\circulo.png" alt="circulo"></ion-img>
  
-  <h2>P = a + b + c</h2>
+  <h2>P = 2 · π · r</h2>
       <ion-input type="number" label="Ingresar radio: " [(ngModel)]="radio"></ion-input>
       <ion-button (click)="calcular()">CALCULAR EL PERÍMETRO</ion-button>
       <p *ngIf="perimetro > 0">Perímetro: {{ perimetro.toFixed(2) }}</p>

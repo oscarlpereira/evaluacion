@@ -19,6 +19,5 @@ export class CirculoComponent {
   perimetro = 0;
   calcular(): void {
     const circulo = new Circulo(this.radio);
-    this.perimetro = circulo.calcularPerimetro();
   }
 }
